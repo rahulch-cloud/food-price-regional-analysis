@@ -1,5 +1,7 @@
 # Food Price Inflation Analysis (1974–2026)
 
+⚠️ Work in Progress: This project is still being expanded with additional visualizations and deeper analysis.
+
 **Analyzing 50 years of USDA Producer Price Index (PPI) data to understand food inflation trends at the wholesale and farm level.**
 
 ## 🎯 Goal
